@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivansh All Services</title>
+<style>
+body{font-family:Arial;background:#eaf6ef;margin:0;text-align:center}
+header{background:#146c43;color:white;padding:25px}
+.card{background:white;margin:15px;padding:20px;border-radius:15px}
+button{background:#146c43;color:white;padding:12px;border:0;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+<h1>Shivansh All Services</h1>
+<p>Nereducherla - 24/7 Services</p>
+</header>
+<div class="card">
+<h2>🍱 Food Delivery</h2>
+<p>Order Food</p>
+<button onclick="order('Food Delivery')">Order Now</button>
+</div>
+<div class="card">
+<h2>🛒 Kirana Delivery</h2>
+<p>Grocery Delivery</p>
+<button onclick="order('Kirana Delivery')">Order Now</button>
+</div>
+<div class="card">
+<h2>🚗 Driving Services</h2>
+<p>Book Driving Service</p>
+<button onclick="order('Driving Services')">Book Now</button>
+</div>
+<h3>Contact: 9490454546</h3>
+<h3>PhonePe / GPay: 9014597995</h3>
+<script>
+function order(s){
+window.location.href='https://wa.me/919490454546?text='+encodeURIComponent('I need '+s);
+}
+</script>
+</body>
+</html>
